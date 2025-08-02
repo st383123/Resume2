@@ -14,3 +14,6 @@
 ### 人格特質
 ### 自我介紹/關於我
 
+git remote add origin https://st383123@github.com/st383123/Resume2.git
+git branch -M main
+git push -u origin main
